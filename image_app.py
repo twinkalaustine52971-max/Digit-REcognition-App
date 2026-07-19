@@ -1,7 +1,7 @@
 import streamlit as st
 import numpy as np
 import tensorflow as tf
-import PIL import Image,ImageOps
+from PIL import Image,ImageOps
 
 st.title("Digit Recognition using CNN (MNIST)")
 st.write("Upload an image of a digit (28×28 grayscale)")
